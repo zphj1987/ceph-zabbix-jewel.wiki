@@ -7,3 +7,7 @@ Welcome to the ceph-zabbix-jewel wiki!
 * 完成集群的平均的提交延时和应用的延时（完成）
 * 完成集群的读写带宽部分（完成）
 * 完成集群的OPS的统计（完成）
+
+----
+图例：
+![](http://static.zybuluo.com/zphj1987/uukuprw99x5uhmwr32yfy6qk/grafana.png)
